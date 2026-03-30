@@ -1,0 +1,224 @@
+
+* { /*mexe em todos os elementos do html*/
+
+  margin: 0; /*tira o espaço  de fora padrão do navegador dos elementos*/
+  padding: 0; /*tira o espaço de dentro padrãp dos elementos*/
+  box-sizing: border-box; /* evita que estoure o layout incluindo a borda no tamanho total do elemento*/
+
+}
+
+body {
+
+  font-family: Arial, Helvetica, sans-serif; /*font do html todo*/
+  background-color: #d6d6d6;
+  display: flex; /*permite movimentação dos elementos*/
+  flex-direction: column; /*direção em coluna*/
+  min-height: 100vh; /*garante a altura do body, mais fácil de manipular e evita que ele sobreponha outros elementos*/
+
+}
+
+a {
+
+  text-decoration: none; /*tira o sublinhado dos links padrão*/
+  color: inherit; /*links herdam as cores do elemento pai*/
+
+}
+
+ul {
+
+  list-style: none; /*tira marcadores de listas*/
+
+}
+
+.container {
+
+  max-width: 1100px; /*limita a largura pra não ficar esticado*/
+  width: 100%; /*usa o comando de cima como referencia e ocupa todo o espaço dele*/
+  margin: 0 auto; /*era pra centralizar o conteudo no meio da página, mas tive que mexer mais depois*/
+  padding: 0 2rem; /*não deixa o conteudo encostar na borda, colocando espaço dentro deles*/
+
+}
+.header {
+
+  background-color: #0e1520;
+  border-bottom: 3px solid #2ec4d6;/*a linha azul debaixo do header*/
+
+}
+
+.header .container {
+
+  display: flex;
+  align-items: center; /*pra alinhar os itens da navbar/titulo na vertical*/
+  justify-content: space-between;/*pra separar o titulo e a navbar pra lados contrários*/
+  height: 56px; /*altura fixa*/
+
+}
+
+.titulo {
+
+  font-size: 1.4rem;/*tamanho do texto*/
+  font-weight: 700;/*deixa as palavras em negrito (ou era pra deixar)*/
+  color: #2ec4d6;/*cor do titulo*/
+  letter-spacing: 0.05em;/*da um espaço leve entre as letras pra não ficar tudo colado*/
+
+}
+
+.navbar {
+
+  display: flex;/*deixa os negócio flexível pra ficar na vertical*/
+  align-items: center;/*coloca tudo no meio*/
+  gap: 0.25rem;/*coloca um espaço pequeno entre cada item da div  */
+
+}
+
+.navbar li a {
+
+  color: #f5c842;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.35rem 0.7rem;/**/
+
+}
+
+.navbar li a:hover {
+
+  color: #ffffff;/*cor quando passar o mouse em cima*/
+
+}
+
+.navbar li.agora a {
+
+  color: #f5c842;
+  font-weight: 700;
+
+}
+
+.banner {
+
+  width: 100%;/*largura*/
+  min-height: 500px;/*altura miníma do banner*/
+  display: flex;/*deixa os negócios flexíveis*/
+  align-items: center;
+  background-image: url('../assets/imgs/bg-jelly-fish-para-home.png');/*imagem*/
+  background-size: cover;/*faz a imagem cobrir todo o espaço sem distorer*/
+  background-position: center;/*centraliza a imagem*/
+  background-color: #111;
+
+}
+
+.banner .container {
+
+  padding-top: 3rem;/*espaço em cima*/
+  padding-bottom: 3rem;/*espaço embaixo*/
+
+}
+
+.banner p {
+
+  color: #ffffff;
+  font-size: 2rem;/*tamanho da fonte*/
+  font-weight: 400;/*negrito*/
+  line-height: 1.4;/*aumenta o espaço entre as linhas pra ler melhor*/
+  max-width: 380px;/*largura máxima pra não estourar o layout*/
+  text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.8);/*sombrinha do texto pra ficar mais fácil de ver*/
+
+}
+
+.banner p span {
+
+  font-weight: 900;/*negrito pro span*/
+
+}
+
+.social {
+
+  flex: 1;/*faz a secction aumentar e ocupar o espaço q sobra entre o body e o footer*/
+  background-color: #d6d6d6;/*cor do fundo*/
+  padding: 3.5rem 1rem;/*espaço ao redor da secction*/
+
+}
+
+.social .container {
+
+  display: flex;
+  justify-content: center;
+
+}
+
+.boxes {
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 3rem;/*espaço entre os cards de icon*/
+  flex-wrap: wrap;/*faz os cards quebrarem pra linha debaixo, se a tela for pequena*/
+
+}
+
+.box {
+
+  display: flex;
+  flex-direction: column;/*coluna*/
+  align-items: center;
+  text-align: center;
+  max-width: 220px;/*largura máxima*/
+  gap: 0.75rem;/* espaço entre os icons*/
+
+}
+
+.box img {
+
+  width: 80px;
+  height: 80px;
+  object-fit: contain;/*pra não distorcer a imagem dos icons*/
+
+}
+
+.box:nth-child(1) h4 { color: #e0005a; }
+.box:nth-child(2) h4 { color:  #e0005a; }
+.box:nth-child(3) h4 { color:  #e0005a; }
+
+.box h4 {
+
+  font-size: 1rem;/*tamanho da font*/
+  font-weight: 700;/*negrito*/
+
+}
+
+.box p {
+
+  font-size: 0.85rem;
+  color: #444444;
+  line-height: 1.6;/*espaço entre as linhs pra ler melhor*/
+
+}
+
+.footer {
+
+  background-color: #2ec4d6;
+  padding: 1rem 0;/*espaço interno*/
+
+}
+
+.footer .container {
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.footer h4 {
+
+  font-size: 0.8rem;
+  font-weight: 500;/*negrito*/
+  color: #ffffff;
+  text-align: center;
+
+}
+
+.version {
+
+  display: none;/*pro version n aparecer*/
+
+}

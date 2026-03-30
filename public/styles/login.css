@@ -1,0 +1,246 @@
+
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+body {
+
+  font-family: Arial, Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /*usei 100 vh pra ficar mais flexivel e sempre caber na tela do navegador*/
+
+}
+
+a {
+
+  text-decoration: none;
+  color: inherit;
+
+}
+
+ul {
+
+  list-style: none;
+
+}
+
+.container {
+
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 2rem;
+
+}
+
+.header {
+
+  background-color: #0e1520;
+  border-bottom: 3px solid #2ec4d6;
+
+}
+
+.header .container {
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+
+}
+
+.titulo {
+
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2ec4d6;
+  letter-spacing: 0.05em;/*usei em pro espaço entre as letras ser proporcional ao tamanho da fonte*/
+
+}
+
+.navbar {
+
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;/*rem pra espaço a partir da fonte raiz do navegador mesmo*/
+
+}
+
+.navbar li a {
+
+  color: #f5c842;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.35rem 0.7rem;
+
+}
+
+.navbar li a:hover {
+
+  color: #ffffff;
+
+}
+
+.navbar li:nth-child(3) {
+
+  color: #555e6e;
+  padding: 0 0.2rem;
+
+}
+
+.navbar li.agora a {
+
+  color: #f5c842;
+  font-weight: 700;
+
+}
+
+.login {
+
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('../assets/imgs/bg-jelly-fish-para_outras_pags.png');
+  background-size: cover;/*pra imagem preencher o espaço todo\*/
+  background-position: center;
+  background-color: #111;
+  padding: 3rem 1rem;
+
+}
+
+.card {
+
+  background-color: #d6d6d6;
+  border-radius: 8px;
+  padding: 2rem 2.5rem;
+  width: 100%;
+  max-width: 480px;
+
+}
+
+.card h2 {
+
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #e0005a;
+  text-align: center;
+  margin-bottom: 1.5rem; /*dar espaço embaixo da margem*/
+
+}
+
+
+.card-login {
+  
+  position: absolute; /*por algum motivo, a div não mexe sem isso aqui*/
+  top: 180px;
+  right: 520px;
+
+}
+
+.card-cadastro {
+  
+  position: absolute;
+  top: 100px; /*vai pra cima*/
+  right: 520px;/*vai pra direita*/
+
+}
+
+.formulario {
+
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+}
+
+.campo {
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+
+}
+
+.campo span {
+
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #e0005a;
+
+}
+
+.campo input {
+
+  width: 100%;
+  padding: 0.6rem 1rem;
+  border: 2px solid #2ec4d6;
+  border-radius: 6px;
+  background-color: #ffffff;
+  font-size: 0.9rem;
+  color: #333;
+  outline: none;/*tira o contorno de clicar no input*/
+
+}
+
+.campo input:focus {
+
+  border-color: #1aa3b5;/*cor da borda*/
+
+}
+
+.botao {
+
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  background-color: #e0005a;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;/*pra tirar a borda do botão*/
+  border-radius: 6px;
+  cursor: pointer;/*o cursos vira uma mãozinha*/
+  width: 100%;
+
+}
+
+.botao:hover {
+
+  background-color: #c0004e;
+
+}
+
+.footer {
+
+  background-color: #2ec4d6;
+  padding: 1rem 0;
+
+}
+
+.footer .container {
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.footer h4 {
+
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #ffffff;
+
+}
+
+.version {
+
+  font-size: 0.75rem;
+  color: #ffffff;
+
+}
